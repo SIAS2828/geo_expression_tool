@@ -5,3 +5,4 @@ plotly
 GEOparse
 six
 biopython
+scipy
